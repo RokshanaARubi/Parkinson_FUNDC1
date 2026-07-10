@@ -1,0 +1,42 @@
+"Source","term_id","term_name","p_value","intersection_size"
+"GO_BP","GO:0042775","mitochondrial ATP synthesis coupled electron transport",1.68386935847776e-13,38
+"GO_BP","GO:0006119","oxidative phosphorylation",7.37292733707891e-12,42
+"GO_BP","GO:0007005","mitochondrion organization",3.36306422065043e-07,73
+"GO_BP","GO:0042776","proton motive force-driven mitochondrial ATP synthesis",8.5854141029699e-07,19
+"GO_BP","GO:0006120","mitochondrial electron transport, NADH to ubiquinone",1.28691232349298e-06,19
+"GO_BP","GO:0007007","inner mitochondrial membrane organization",5.92511816919459e-06,17
+"GO_BP","GO:0007006","mitochondrial membrane organization",1.35811069248089e-05,20
+"GO_BP","GO:0016241","regulation of macroautophagy",5.00407614340677e-05,41
+"GO_BP","GO:0016236","macroautophagy",0.00161949111059251,60
+"GO_BP","GO:0006123","mitochondrial electron transport, cytochrome c to oxygen",0.00244552593607489,9
+"GO_BP","GO:0010506","regulation of autophagy",0.00289220848470866,58
+"GO_BP","GO:0006914","autophagy",0.00473119914341833,84
+"GO_BP","GO:0006122","mitochondrial electron transport, ubiquinol to cytochrome c",0.00913093391340904,6
+"GO_BP","GO:0051654","establishment of mitochondrion localization",0.00985565888626302,10
+"GO_BP","GO:0010821","regulation of mitochondrion organization",0.0124203775900153,23
+"GO_BP","GO:1902108","regulation of mitochondrial membrane permeability involved in apoptotic process",0.0138420100172658,12
+"GO_BP","GO:0051560","mitochondrial calcium ion homeostasis",0.0220180204352158,8
+"GO_BP","GO:0032981","mitochondrial respiratory chain complex I assembly",0.0253317213543976,10
+"GO_BP","GO:0006851","mitochondrial calcium ion transmembrane transport",0.0281188113037805,8
+"GO_BP","GO:0033108","mitochondrial respiratory chain complex assembly",0.0317907810130303,18
+"GO_BP","GO:1902110","positive regulation of mitochondrial membrane permeability involved in apoptotic process",0.036436652166918,10
+"GO_BP","GO:0047497","mitochondrion transport along microtubule",0.0447519416209071,8
+"GO_BP","GO:0034643","establishment of mitochondrion localization, microtubule-mediated",0.0447519416209071,8
+"GO_BP","GO:0097345","mitochondrial outer membrane permeabilization",0.049919740185837,9
+"GO_CC","GO:0005739","mitochondrion",2.97260568145417e-22,297
+"GO_CC","GO:0031966","mitochondrial membrane",2.24840246053012e-16,146
+"GO_CC","GO:0005740","mitochondrial envelope",5.02630766795217e-16,152
+"GO_CC","GO:0005743","mitochondrial inner membrane",7.66496830883939e-15,104
+"GO_CC","GO:0098798","mitochondrial protein-containing complex",7.31180315932103e-10,48
+"GO_CC","GO:0005741","mitochondrial outer membrane",2.0259132048197e-07,49
+"GO_CC","GO:0005742","mitochondrial outer membrane translocase complex",2.81662375061535e-06,11
+"GO_CC","GO:0098799","outer mitochondrial membrane protein complex",5.58762849077891e-06,11
+"GO_CC","GO:0098800","inner mitochondrial membrane protein complex",1.52964070139759e-05,18
+"GO_CC","GO:0005759","mitochondrial matrix",2.21584941996439e-05,81
+"GO_CC","GO:0044284","mitochondrial crista junction",0.000541292468612472,5
+"GO_CC","GO:0005758","mitochondrial intermembrane space",0.000698029052049431,21
+"GO_CC","GO:0005761","mitochondrial ribosome",0.0114126206278304,18
+"GO_CC","GO:0005762","mitochondrial large ribosomal subunit",0.0346746470545752,12
+"GO_CC","GO:0005744","TIM23 mitochondrial import inner membrane translocase complex",0.0441321326786615,6
+"KEGG","KEGG:00190","Oxidative phosphorylation",5.77645998098079e-18,48
+"KEGG","KEGG:04137","Mitophagy - animal",0.0268813528205106,19

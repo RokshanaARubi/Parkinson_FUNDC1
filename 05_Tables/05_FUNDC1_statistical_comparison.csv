@@ -1,0 +1,5 @@
+"Method","Statistic","P_value","Adjusted_P_value","Notes"
+"Welch two-sample t-test",-2.386,0.0322,NA,"Does not assume equal variances"
+"Wilcoxon rank-sum test",34,0.0338,NA,"Normality-free robustness check"
+"Cohen's d (Hedges-corrected)",-1.032,NA,NA,"4"
+"limma moderated t-test (primary)",-2.461,0.0209,0.311,"Empirical Bayes moderated variance; primary reported statistic"
