@@ -1,4 +1,3 @@
-````md
 # Cross-Dataset Transcriptomic Characterization of FUNDC1 in Parkinson's Disease
 
 ## Overview
@@ -7,7 +6,7 @@ This project investigates the transcriptomic expression pattern and potential bi
 
 The study uses publicly available **Gene Expression Omnibus (GEO)** transcriptomic datasets and follows an independent discovery-validation design to determine whether FUNDC1 shows a consistent expression pattern across PD cohorts.
 
-Rather than merging datasets, each cohort was analyzed independently and the direction and magnitude of FUNDC1 expression were compared across datasets.
+Rather than merging datasets, each cohort was analyzed independently, and the direction and magnitude of FUNDC1 expression were compared across datasets.
 
 ---
 
@@ -107,6 +106,8 @@ The primary focus was on:
 - P-value
 - False discovery rate (FDR-adjusted P-value)
 
+---
+
 ## 2. Cross-Dataset Validation
 
 FUNDC1 expression was evaluated independently in both datasets.
@@ -119,6 +120,8 @@ The consistency of:
 
 was assessed across the discovery and validation cohorts.
 
+---
+
 ## 3. ROC Analysis
 
 Receiver operating characteristic (ROC) analysis was performed to evaluate the ability of FUNDC1 expression to distinguish Parkinson's disease samples from controls.
@@ -127,9 +130,13 @@ Receiver operating characteristic (ROC) analysis was performed to evaluate the a
 
 This result is considered exploratory and requires validation in larger independent cohorts.
 
+---
+
 ## 4. Gene Correlation Analysis
 
 Genes correlated with FUNDC1 expression were investigated to identify transcriptional patterns associated with FUNDC1.
+
+---
 
 ## 5. Functional Enrichment Analysis
 
@@ -145,11 +152,15 @@ The analysis focused on biological processes and pathways related to:
 - Autophagy
 - Mitophagy
 
+---
+
 ## 6. Gene Set Enrichment Analysis
 
 GSEA was performed to determine whether predefined biological gene sets showed coordinated changes between Parkinson's disease and control samples.
 
 Mitophagy-related gene sets showed evidence of coordinated reduction.
+
+---
 
 ## 7. Protein-Protein Interaction Analysis
 
@@ -205,7 +216,8 @@ The main figures from the analysis are shown below.
 
 ## 1. FUNDC1 Expression Across Parkinson's Disease Cohorts
 
-![FUNDC1 Expression](04_Figures/FUNDC1_expression/FUNDC1_expression.png)
+![FUNDC1 Expression](04_Figures/02_QC_density_before.png)
+![FUNDC1 Expression](04_Figures/02_QC_density_after.png)
 
 *Comparison of FUNDC1 expression between Parkinson's disease and control samples across the analyzed datasets.*
 
@@ -213,7 +225,7 @@ The main figures from the analysis are shown below.
 
 ## 2. ROC Curve
 
-![ROC Curve](04_Figures/ROC/FUNDC1_ROC.png)
+![ROC Curve](04_Figures/06_FUNDC1_ROC_curve.png)
 
 *ROC analysis evaluating the ability of FUNDC1 expression to distinguish Parkinson's disease samples from control samples.*
 
@@ -223,7 +235,7 @@ The main figures from the analysis are shown below.
 
 ## 3. Differential Expression / Cross-Dataset Validation
 
-![Cross Dataset Validation](04_Figures/FUNDC1_expression/cross_dataset_validation.png)
+![Cross Dataset Validation](04_Figures/11_FUNDC1_validation_boxplot.png)
 
 *Comparison of the direction and magnitude of FUNDC1 expression changes across the discovery and validation datasets.*
 
@@ -231,15 +243,15 @@ The main figures from the analysis are shown below.
 
 ## 4. Functional Enrichment Analysis
 
-![Functional Enrichment](04_Figures/enrichment/GO_KEGG_enrichment.png)
-
+![Functional Enrichment](04_Figures/08_GO_BP_dotplot.png)
+![Functional Enrichment](04_Figures/08_KEGG_dotplot.png)
 *Gene Ontology and KEGG pathway enrichment analysis of FUNDC1-associated genes.*
 
 ---
 
 ## 5. GSEA Results
 
-![GSEA](04_Figures/GSEA/mitophagy_GSEA.png)
+![GSEA](04_Figures/09_GSEA_KEGG_NES_barplot.png)
 
 *Gene set enrichment analysis showing coordinated changes in mitophagy-related gene sets.*
 
@@ -247,7 +259,7 @@ The main figures from the analysis are shown below.
 
 ## 6. STRING Protein-Protein Interaction Network
 
-![STRING Network](04_Figures/STRING/STRING_network.png)
+![STRING Network](04_Figures/10_STRING_network_preview.png)
 
 *Protein-protein interaction network of genes associated with FUNDC1.*
 
@@ -420,4 +432,3 @@ Mymensingh, Bangladesh
 # Disclaimer
 
 This project is an independent bioinformatics re-analysis of publicly available transcriptomic datasets. The findings are exploratory and should not be interpreted as clinical diagnostic evidence or as proof of a causal role of FUNDC1 in Parkinson's disease.
-````
