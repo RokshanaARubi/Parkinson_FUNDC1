@@ -212,7 +212,7 @@ GSEA further indicated coordinated reduction of mitophagy-related gene expressio
 
 The main figures from the analysis are shown below.
 
-> **Note:** Replace the image paths with the actual names and locations of your figure files in the GitHub repository.
+
 
 ## 1. FUNDC1 Expression Across Parkinson's Disease Cohorts
 
@@ -359,11 +359,7 @@ FUNDC1-Parkinsons-Transcriptomics/
 │   └── ...
 │
 ├── 04_Figures/
-│   ├── FUNDC1_expression/
-│   ├── ROC/
-│   ├── enrichment/
-│   ├── GSEA/
-│   └── STRING/
+│   
 │
 ├── 05_Tables/
 │
